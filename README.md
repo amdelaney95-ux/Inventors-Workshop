@@ -24,4 +24,4 @@ Open the game online once. When **Settings and help** says it is ready to reopen
 
 Progress stays in this browser. Export your **Inventor’s Notebook** to move junior missions and notes to another device. Use **My designs** to export a lab machine.
 
-This repository contains the web release. GitHub Pages serves the root of `main`. See [NOTICE.txt](NOTICE.txt) for library and font credits.
+This repository contains the web release. The same files are on `main` and `gh-pages`. See [NOTICE.txt](NOTICE.txt) for library and font credits.
