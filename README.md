@@ -6,6 +6,8 @@
 
 Can you lift Bunny to the treehouse? Turn a gear by hand, thread the rope and try the motor. When the lift works, wire the call buttons and write a program that keeps Bunny safe.
 
+At the top, Bunny walks across the porch, closes the door and peeks out of the round window. Tap **Reset** or press **R** to bring Bunny back to the basket and keep your build. Choosing another challenge brings Bunny back automatically.
+
 ## Pick a challenge
 
 Open **Little Inventors** and choose any of the 39 challenges on the mission map.

@@ -1,7 +1,7 @@
 // Other Game Shelf titles share this origin. Limit reads and cleanup to our own scope.
 const base = self.registration.scope
 const prefix = 'inventors-workshop:' + base + ':'
-const name = prefix + '56de533b37b432'
+const name = prefix + '3815700034ff85'
 const page = new URL('index.html', base).href
 const files = ["manifest.webmanifest","icon-192.png","icon-512.png","icon-maskable-512.png","apple-touch-icon.png","shelf-cover.webp"].map(path => new URL(path, base).href)
 
