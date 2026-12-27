@@ -20,6 +20,12 @@ Open **Little Inventors** and choose any of the 39 challenges on the mission map
 
 Try **34 · Treehouse Express** for a challenge that combines gears, a pulley and code. Use **Hint** when you get stuck. In **Engineering Lab** you can inspect the moving teeth and compare measurements. **Free Build** lets you design your own machine.
 
+## Listen to a challenge
+
+Pick a challenge to hear its goal. Press **Listen** to replay it or **Stop** to end the reading. When an Explorer hint or result is on screen, Listen repeats that prompt. The play button with sound waves does the same thing on smaller screens.
+
+**Settings and help** lets you turn automatic reading off while keeping Listen available. Mute silences speech and effects. The 39 goals and 33 Explorer prompts are recorded in the game and work offline after the first download.
+
 ## Play offline
 
 Open the game online once. When **Settings and help** says it is ready to reopen offline, you can play without a connection. Use **Install** or **Add to Home Screen** in your browser to give the game its own icon.
