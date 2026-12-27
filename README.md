@@ -1,0 +1,27 @@
+# Inventor’s Workshop
+
+[Play Inventor’s Workshop](https://amdelaney95-ux.github.io/Inventors-Workshop/) · [Open Game Shelf](https://amdelaney95-ux.github.io/Game-Shelf/)
+
+![A hand crank and two gears lift a smiling rabbit in a basket beside a treehouse.](shelf-cover.webp)
+
+Can you lift Bunny to the treehouse? Turn a gear by hand, thread the rope and try the motor. When the lift works, wire the call buttons and write a program that keeps Bunny safe.
+
+## Pick a challenge
+
+Open **Little Inventors** and choose any of the 39 challenges on the mission map.
+
+| Level | Challenges | What to try |
+| --- | --- | --- |
+| Explorer | 1–9 | Match pictures and try gears, pulleys, linkages and simple instructions. |
+| Builder | 10–27 | Fit a whole gear train, rig a crane and combine machines. |
+| Inventor | 28–39 | Wire logic gates, program sensors and debug a sequence one step at a time. |
+
+Try **34 · Treehouse Express** for a challenge that combines gears, a pulley and code. Use **Hint** when you get stuck. In **Engineering Lab** you can inspect the moving teeth and compare measurements. **Free Build** lets you design your own machine.
+
+## Play offline
+
+Open the game online once. When **Settings and help** says it is ready to reopen offline, you can play without a connection. Use **Install** or **Add to Home Screen** in your browser to give the game its own icon.
+
+Progress stays in this browser. Export your **Inventor’s Notebook** to move junior missions and notes to another device. Use **My designs** to export a lab machine.
+
+This repository contains the web release. GitHub Pages serves the root of `main`. See [NOTICE.txt](NOTICE.txt) for library and font credits.
