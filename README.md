@@ -24,7 +24,7 @@ Try **34 · Treehouse Express** for a challenge that combines gears, a pulley an
 
 Pick a challenge to hear its goal. Press **Listen** to replay it or **Stop** to end the reading. When an Explorer hint or result is on screen, Listen repeats that prompt. The play button with sound waves does the same thing on smaller screens.
 
-**Settings and help** lets you turn automatic reading off while keeping Listen available. Mute silences speech and effects. The 39 goals and 33 Explorer prompts are recorded in the game and work offline after the first download.
+**Settings and help** lets you turn automatic reading off while keeping Listen available. Mute silences speech and effects. Open Hints in Builder or Inventor to hear each clue as you reveal it. Each visible hint has its own Listen button. The 39 goals, 33 Explorer prompts and 90 hints are recorded in the game and work offline after the first download.
 
 ## Play offline
 
